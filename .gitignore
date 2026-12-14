@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+*.sqlite3
+ecampus_browser_profile/
+ecampus_debug.*
+ecampus_tugas.*
